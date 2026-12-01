@@ -1,13 +1,15 @@
 ANGELL HASMAN -> LEADINGRE FEED AUDIT
-Generated: 2026-11-30 20:14:18 UTC
+Generated: 2026-12-01 11:47:42 UTC
 
 Listing-set URL: https://maxhasman.ca/leading-real-estate.html
-Listings discovered: 20
-Listings parsed: 20
-Total photo URLs: 740
+Listings discovered: 19
+Listings parsed: 19
+Total photo URLs: 700
 Virtual tours: 10
 Feed updated: YES
 Fatal issues: 0
+
+NOTE: The current selected-listing count is 19 rather than 20. This is not automatically fatal as long as the page intentionally contains that number.
 
 INDEX PAGES READ
 - INDEX PAGE: https://maxhasman.ca/leading-real-estate.html
@@ -339,26 +341,7 @@ Address: 3106 O Hara Lane, Surrey V4A 3E7
    Fatal: none
    Warnings:
 
-18. R3127148
-   ListingKey: MRP-108837206
-   URL: https://maxhasman.ca/leading-real-estate.html/listing.r3127148-9304-steller-s-way-whistler-v8e-1m1.108837206
-Address: 9304 Steller S Way, Whistler V8E 1M1
-   Price: 6700000
-   Status: Active
-   Type: Residential / Single Family Residence
-   Listing agent: Angell Hasman
-   Agent assignment: office/reciprocity brokerage disclosure
-   Brokerage disclosure: Listed by Angell Hasman & Associates Realty Ltd.
-   Bedrooms: 6
-   Bathrooms: 6 total (6 full / 0 half)
-   Bathroom source: https://maxhasman.ca/leading-real-estate.html/listing.r3127148-9304-steller-s-way-whistler-v8e-1m1.108837206
-   Virtual tour: [none detected]
-   Living area: 4932
-   Photos: 40
-   Fatal: none
-   Warnings:
-
-19. R3150369
+18. R3150369
    ListingKey: MRP-109410668
    URL: https://maxhasman.ca/leading-real-estate.html/listing.r3150369-38574-high-creek-drive-squamish-v8b-0t6.109410668
 Address: 38574 High Creek Drive, Squamish V8B 0T6
@@ -377,7 +360,7 @@ Address: 38574 High Creek Drive, Squamish V8B 0T6
    Fatal: none
    Warnings:
 
-20. R3169243
+19. R3169243
    ListingKey: MRP-109887036
    URL: https://maxhasman.ca/leading-real-estate.html/listing.r3169243-9149-wedge-creek-rise-whistler-v8e-1m1.109887036
 Address: 9149 Wedge Creek Rise , Whistler V8E 1M1

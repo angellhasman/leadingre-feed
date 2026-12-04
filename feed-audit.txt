@@ -1,10 +1,10 @@
 ANGELL HASMAN -> LEADINGRE FEED AUDIT
-Generated: 2026-12-03 22:06:59 UTC
+Generated: 2026-12-04 02:02:09 UTC
 
 Listing-set URL: https://maxhasman.ca/leading-real-estate.html
 Listings discovered: 19
 Listings parsed: 19
-Total photo URLs: 739
+Total photo URLs: 700
 Virtual tours: 10
 Feed updated: YES
 Fatal issues: 0
@@ -356,7 +356,7 @@ Address: 38574 High Creek Drive, Squamish V8B 0T6
    Bathroom source: https://maxhasman.ca/leading-real-estate.html/listing.r3150369-38574-high-creek-drive-squamish-v8b-0t6.109410668
    Virtual tour: [none detected]
    Living area: 4137
-   Photos: 78
+   Photos: 39
    Fatal: none
    Warnings:
 

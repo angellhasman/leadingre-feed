@@ -1,15 +1,15 @@
 ANGELL HASMAN -> LEADINGRE FEED AUDIT
-Generated: 2026-12-18 13:51:38 UTC
+Generated: 2026-12-19 02:07:40 UTC
 
 Listing-set URL: https://maxhasman.ca/leading-real-estate.html
-Listings discovered: 18
-Listings parsed: 18
-Total photo URLs: 328
-Virtual tours: 3
+Listings discovered: 17
+Listings parsed: 17
+Total photo URLs: 288
+Virtual tours: 2
 Feed updated: NO
 Fatal issues: 45
 
-NOTE: The current selected-listing count is 18 rather than 20. This is not automatically fatal as long as the page intentionally contains that number.
+NOTE: The current selected-listing count is 17 rather than 20. This is not automatically fatal as long as the page intentionally contains that number.
 
 INDEX PAGES READ
 - INDEX PAGE: https://maxhasman.ca/leading-real-estate.html
@@ -308,26 +308,7 @@ Address: 6693 Tapley Place, Whistler V6E 0C5
    Fatal: none
    Warnings:
 
-13. R3160234
-   ListingKey: MRP-109679749
-   URL: https://maxhasman.ca/leading-real-estate.html/listing.r3160234-450-macbeth-crescent-west-vancouver-v7t-1v7.109679749
-Address: 450 Macbeth Crescent, West Vancouver V7T 1V7
-   Price: 9688000
-   Status: Active
-   Type: Residential / Single Family Residence
-   Listing agent: Angell Hasman
-   Agent assignment: office/reciprocity brokerage disclosure
-   Brokerage disclosure: Listed by Angell, Hasman & Associates Realty Ltd.
-   Bedrooms: 6
-   Bathrooms: 8 total (7 full / 1 half)
-   Bathroom source: https://maxhasman.ca/leading-real-estate.html/listing.r3160234-450-macbeth-crescent-west-vancouver-v7t-1v7.109679749
-   Virtual tour: https://www.youtube.com/watch?v=NCPcQKhrSQM
-   Living area: 10691
-   Photos: 40
-   Fatal: none
-   Warnings:
-
-14. R3141069
+13. R3141069
    ListingKey: MRP-109180105
    URL: https://maxhasman.ca/leading-real-estate.html/listing.r3141069-3205-archibald-way-whistler-v8e-0b8.109180105
 Address: 3205 Archibald Way, Whistler V8E 0B8
@@ -346,7 +327,7 @@ Address: 3205 Archibald Way, Whistler V8E 0B8
    Fatal: none
    Warnings:
 
-15. MRP-LEADING-REAL-ESTATE-HTML
+14. MRP-LEADING-REAL-ESTATE-HTML
    ListingKey: MRP-LEADING-REAL-ESTATE-HTML
    URL: https://maxhasman.ca/leading-real-estate.html?offmarket=1
 Address:  , West Vancouver
@@ -373,7 +354,7 @@ Address:  , West Vancouver
      - no public 'Listed by' brokerage disclosure found; defaulted agent attribution to Angell Hasman
      - full/half bathroom split not found on MyRealPage; both fields remain blank rather than guessing
 
-16. R3177085
+15. R3177085
    ListingKey: MRP-110132392
    URL: https://maxhasman.ca/leading-real-estate.html/listing.r3177085-3106-o-hara-lane-surrey-v4a-3e7.110132392
 Address: 3106 O Hara Lane, Surrey V4A 3E7
@@ -392,7 +373,7 @@ Address: 3106 O Hara Lane, Surrey V4A 3E7
    Fatal: none
    Warnings:
 
-17. R3150369
+16. R3150369
    ListingKey: MRP-109410668
    URL: https://maxhasman.ca/leading-real-estate.html/listing.r3150369-38574-high-creek-drive-squamish-v8b-0t6.109410668
 Address: 38574 High Creek Drive, Squamish V8B 0T6
@@ -411,7 +392,7 @@ Address: 38574 High Creek Drive, Squamish V8B 0T6
    Fatal: none
    Warnings:
 
-18. R3169243
+17. R3169243
    ListingKey: MRP-109887036
    URL: https://maxhasman.ca/leading-real-estate.html/listing.r3169243-9149-wedge-creek-rise-whistler-v8e-1m1.109887036
 Address: 9149 Wedge Creek Rise , Whistler V8E 1M1
